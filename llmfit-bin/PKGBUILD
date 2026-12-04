@@ -1,7 +1,7 @@
 # Maintainer: <agustinballesteros04@gmail.com>
 pkgname=llmfit-bin
 _pkgname=llmfit
-pkgver=1.1.21
+pkgver=1.1.22
 pkgrel=1
 pkgdesc="CLI tool to tell which LLM models will run best on your hardware"
 arch=('x86_64')
@@ -12,7 +12,7 @@ provides=("$_pkgname")
 conflicts=("$_pkgname")
 
 source=("${_pkgname}-${pkgver}-linux.tar.gz::https://github.com/AlexsJones/llmfit/releases/download/v${pkgver}/${_pkgname}-v${pkgver}-x86_64-unknown-linux-gnu.tar.gz")
-sha256sums=('f61a27eb660aeca6536a290ee5789824cbf36a84ba932a2d98e397a33e7fe46d')
+sha256sums=('c4811590b9c0781ef00081d9da5aff3a985d78ee6348d92452dcf402a9c77726')
 
 
 package() {

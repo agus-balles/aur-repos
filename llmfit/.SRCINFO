@@ -1,6 +1,6 @@
 pkgbase = llmfit
 	pkgdesc = CLI tool to tell which LLM models will run best on your hardware
-	pkgver = 1.1.21
+	pkgver = 1.1.22
 	pkgrel = 1
 	url = https://github.com/AlexsJones/llmfit
 	arch = x86_64
@@ -11,7 +11,7 @@ pkgbase = llmfit
 	makedepends = cargo
 	makedepends = clang
 	depends = glibc
-	source = git+https://github.com/AlexsJones/llmfit.git#tag=v1.1.21
-	sha256sums = bad570f3660b70fe31248279e56eabc4ea9aec2c13dabe407a4c468c20b0cbe4
+	source = git+https://github.com/AlexsJones/llmfit.git#tag=v1.1.22
+	sha256sums = 10de415fb77508de12ef6097063703107913fd6f78edb2397b62744788af3a60
 
 pkgname = llmfit
