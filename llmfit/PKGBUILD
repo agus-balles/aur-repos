@@ -1,7 +1,7 @@
 # Maintainer: Agustin <agustinballesteros04@gmail.com>
 
 pkgname=llmfit
-pkgver=1.1.22
+pkgver=1.1.23
 pkgrel=1
 pkgdesc="CLI tool to tell which LLM models will run best on your hardware"
 arch=('x86_64' 'aarch64')
@@ -12,7 +12,7 @@ depends=('glibc')
 makedepends=('git' 'rust' 'cargo' 'clang')
 
 source=("git+https://github.com/AlexsJones/llmfit.git#tag=v${pkgver}")
-sha256sums=('10de415fb77508de12ef6097063703107913fd6f78edb2397b62744788af3a60')
+sha256sums=('147d60578f91b92bd00915cb5bda9573542fb99981c339dd5c7af20b6251beb7')
 
 _setup_build_env() {
   export CC=clang
